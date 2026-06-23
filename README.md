@@ -90,7 +90,7 @@ Sabarno Chakraborty
 
 Aspiring Data Analyst | SQL | Python | Tableau | Power BI
 
-LinkedIn: [linkedin.com/in/sabarnochakraborty]
+LinkedIn: [http://linkedin.com/in/sabarnochakraborty]
 
 
 GitHub: [https://github.com/MAXONIXMAX]
